@@ -23,7 +23,7 @@ const projects = [
     domain: "padhakoo.vercel.app",
     liveUrl: "https://padhakoo.vercel.app",
     githubUrl: "https://github.com/Sameer-barlas/padhakoo",
-    image: "/projects/padhakoo.jpg",
+    image: "/projects/padhakoo.jpg?v=2",
     accent: "amber",
     categories: ["flagship", "problem-solving", "tools"],
     tags: ["React", "TypeScript", "MongoDB", "Express", "PWA"],
