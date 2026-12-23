@@ -17,19 +17,19 @@ const projects = [
     tier: "flagship",
     groupLabel: "Real-World • EdTech PWA",
     title: "Padhakoo",
-    subtitle: "Calm study timer & installable PWA with 3D Hud Hud AI coach",
+    subtitle: "Calm study timer & installable PWA with Padhakoo AI coach",
     description:
       "Study companion with 8 focus modes, spaced repetition, Bonus XP, and 4x daily Web Push check-ins.",
     domain: "padhakoo.vercel.app",
     liveUrl: "https://padhakoo.vercel.app",
     githubUrl: "https://github.com/Sameer-barlas/padhakoo",
-    image: null,
+    image: "/projects/padhakoo.jpg",
     accent: "amber",
     categories: ["flagship", "problem-solving", "tools"],
     tags: ["React", "TypeScript", "MongoDB", "Express", "PWA"],
     badge: "Flagship • PWA",
     stats: "8 Study Modes • Cross-Device Sync",
-    previewVariant: "padhakoo",
+    previewVariant: "image",
   },
   {
     id: "fytrova",
@@ -270,7 +270,7 @@ function StyledPreview({ variant, title }) {
             <span className="font-mono text-[11px] font-bold text-amber-200">25:00</span>
           </div>
           <div className="text-left">
-            <p className="text-xs font-display font-bold text-white leading-tight">Hud Hud Coach</p>
+            <p className="text-xs font-display font-bold text-white leading-tight">Padhakoo</p>
             <p className="text-[10px] font-mono text-emerald-300 mt-0.5">+30 Bonus XP Ready</p>
           </div>
         </div>
